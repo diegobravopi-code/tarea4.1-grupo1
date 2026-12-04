@@ -1,6 +1,6 @@
 String identificador = lbl_dni.getText();
         String nombreConApellidos = lbl_apellido.getText() + ", " + lbl_nombre.getText();
-        String telefono = lbl_telefono.getText();
+        String telefono = jbtx_radio.getSelectedItem().toString + " "+ lbl_telefono.getText();
         String departamento = lbl_departamento.getSelectedItem().toString();
         String contrato = btn_contrato.getSelection().toString();
         LocalDate fecha = LocalDate.parse(scr_fecha.getValue().toString());
