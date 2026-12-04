@@ -16,9 +16,9 @@ public class Empleado {
     private String telefono;
     private String departamento;
     private String contrato;
-    private Date fechaAlta;
+    private LocalDate fechaAlta;
 
-    public Empleado(String dni, String apellidoNombre, String telefono, String departamento, String contrato, Date fechaAlta) {
+    public Empleado(String dni, String apellidoNombre, String telefono, String departamento, String contrato, LocalDate fechaAlta) {
         this.dni = dni;
         this.apellidoNombre = apellidoNombre;
         this.telefono = telefono;
@@ -67,11 +67,11 @@ public class Empleado {
         this.contrato = contrato;
     }
 
-    public Date getFechaAlta() {
+    public LocalDate getFechaAlta() {
         return fechaAlta;
     }
 
-    public void setFechaAlta(Date fechaAlta) {
+    public void setFechaAlta(LocalDate fechaAlta) {
         this.fechaAlta = fechaAlta;
     }
     
